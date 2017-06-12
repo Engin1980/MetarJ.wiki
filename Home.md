@@ -13,6 +13,7 @@ METAR LKPR 122130Z 32008KT CAVOK 15/09 Q1016 NOSIG
 
 ... will be decoded into...
 
+`pre`
 root :  [eng.metarJava.Report]
   Type : METAR [eng.metarJava.enums.ReportType]
   Correction : false [java.lang.Boolean]
@@ -66,3 +67,4 @@ root :  [eng.metarJava.Report]
     IsNoSignificantChange : true [java.lang.Boolean]
     Trends : null [? eng.metarJava.support.ReadOnlyList]
   Remark : null [? java.lang.String]
+`/pre`
