@@ -14,9 +14,13 @@ METAR LKPR 122130Z 32008KT CAVOK 15/09 Q1016 NOSIG
 ... will be decoded into...
 
 `root :  [eng.metarJava.Report]
+
   Type : METAR [eng.metarJava.enums.ReportType]
+
   Correction : false [java.lang.Boolean]
+
   Icao : LKPR [java.lang.String]
+
   DayTime :  [eng.metarJava.support.DayHourMinute]
     Day : 12 [java.lang.Integer]
     Hour : 21 [java.lang.Integer]
