@@ -15,3 +15,14 @@ This project contains classes used to decode and encode METAR report from/into i
 * eng.metarJava.decoders.support - a package containing supporting classes used by the classes in the main package. Most interesting are _xxxHelper_ classes used to simplify most common encoding/decoding operations.
 
 ## MetarJavaDownloader
+This project contains classes used to download METAR reports from the Internet. It contains only one package:
+* eng.metarJava.downloaders - which contains main downloading class _Downloader_ and (currently) its one implementation _NoaaGovDownloader_ downloading METAR reports from _noaa.gov_ server.
+
+## MetarDemoClient
+This project is a simple JavaFX interface used to test and demonstrate the behavior of the downloading, decoding and encoding.
+
+### ObjecTreeBuilder
+This project is not generally for MetarJ project, but is used by _MetarDemoClient_ project to visualise the decoding result.
+
+## MetarTesting
+This project is used to simply test the decoding/encoding over a big set of airfields at once and is supposed to be used for testing purposes only.
