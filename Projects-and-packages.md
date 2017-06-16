@@ -1,4 +1,3 @@
-# Repo projects
 Repo contains 6 projects explained below:
 
 ## MetarJava
