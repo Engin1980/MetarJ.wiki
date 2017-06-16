@@ -5,13 +5,13 @@ This implementation (as every implementation of `Downloader` interface) contains
 Simple example:
 
 ```
- Downloader d = new NoaaGovDownloader();
+Downloader d = new NoaaGovDownloader();
     
-    String ret = "N/A";
-    try {
-      ret = d.download("LKPR");
-    } catch (IOException ex) {
-      System.out.println(ex.getMessage());
-    }
-    System.out.println(ret);
+String ret = "N/A";
+try {
+  ret = d.download("LKPR");
+} catch (IOException ex) {
+  System.out.println(ex.getMessage());
+}
+System.out.println(ret);
 ```
