@@ -1,0 +1,1 @@
+To download a report, you need an implementation of 'eng.metarJava.downloaders.Downloader.java' interface.
